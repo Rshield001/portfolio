@@ -844,6 +844,10 @@ ul {
   font-weight: 700;
 }
 
+.project-featured .button + p {
+  margin-top: 1rem;
+}
+
 .project-card a:hover {
   text-shadow: 0 0 12px rgba(0, 240, 255, 0.55);
 }
